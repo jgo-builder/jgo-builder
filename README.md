@@ -7,3 +7,5 @@ I'm a pharmacist who got into automation and building my own tools. These days I
 - 🌱 **Learning:** git, GitHub and open source
 - 🤝 **Open to:** ideas, suggestions and fixes on my public projects
 - 🎮 **Off the clock:** World of Warcraft: Forever
+
+Find me on X: [@glodjomlo](https://x.com/glodjomlo)
